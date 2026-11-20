@@ -1,0 +1,261 @@
+{
+ "fps": 60,
+ "durationInFrames": 1584,
+ "bpm": 96,
+ "transpose": 9,
+ "calm": false,
+ "musicGain": 0.6,
+ "scenes": [
+  {
+   "id": "b1",
+   "start": 0,
+   "end": 366,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 10,
+     "type": "pop",
+     "gain": 0.5
+    },
+    {
+     "cue": 40,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 112,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 184,
+     "type": "tick",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "start": 366,
+   "end": 646,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 16,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 26,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 36,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 46,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 56,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 120,
+     "type": "whoosh",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "start": 646,
+   "end": 964,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 56,
+     "type": "tick",
+     "gain": 0.5
+    },
+    {
+     "cue": 78,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 110,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 150,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 182,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "start": 964,
+   "end": 1294,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 24,
+     "type": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "cue": 24,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 38,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 52,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 66,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 80,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 190,
+     "type": "tick",
+     "gain": 0.6
+    },
+    {
+     "cue": 200,
+     "type": "chime",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "start": 1294,
+   "end": 1584,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 14,
+     "type": "pop",
+     "gain": 0.7
+    },
+    {
+     "cue": 110,
+     "type": "chime",
+     "gain": 0.7
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "k": "swap",
+   "bg": "black",
+   "label": "Building in the open",
+   "h": "Deployed on",
+   "swap": [
+    "Sepolia.",
+    "testnet.",
+    "Etherscan."
+   ],
+   "sub": "Every contract is live and verifiable on Etherscan. Testnet only.",
+   "id": "b1",
+   "start": 0,
+   "end": 366
+  },
+  {
+   "k": "cluster",
+   "bg": "black2",
+   "label": "The stack",
+   "h": "Five ingredients.",
+   "chips": [
+    "ENS subnames",
+    "Midnight ZK",
+    "1inch SwapVM",
+    "Uniswap v4",
+    "World ID"
+   ],
+   "id": "b2",
+   "start": 366,
+   "end": 646
+  },
+  {
+   "k": "type",
+   "bg": "black",
+   "label": "Try it",
+   "text": "Give your first agent guardrails.",
+   "reply": "Connect a wallet. Run a guarded execution.",
+   "id": "b3",
+   "start": 646,
+   "end": 964
+  },
+  {
+   "k": "cards",
+   "bg": "black2",
+   "label": "Five steps",
+   "h": "See it work.",
+   "cards": [
+    {
+     "t": "Connect",
+     "d": "A wallet with Sepolia ETH"
+    },
+    {
+     "t": "Identity",
+     "d": "Give your agent an ENS name"
+    },
+    {
+     "t": "Small trade",
+     "d": "Runs by itself"
+    },
+    {
+     "t": "Big trade",
+     "d": "Waits for a human"
+    },
+    {
+     "t": "Stop",
+     "d": "Start and cancel"
+    }
+   ],
+   "pick": 3,
+   "id": "b4",
+   "start": 964,
+   "end": 1294
+  },
+  {
+   "k": "end",
+   "bg": "black",
+   "name": "AegisNet",
+   "line": "Give your first agent guardrails.",
+   "url": "aegisnet.solrun.fun · @AegisNets",
+   "foot": "AegisNet · Building on Sepolia testnet · Not financial advice",
+   "id": "b5",
+   "start": 1294,
+   "end": 1584
+  }
+ ]
+}

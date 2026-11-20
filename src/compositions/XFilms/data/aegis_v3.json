@@ -1,0 +1,242 @@
+{
+ "fps": 60,
+ "durationInFrames": 1520,
+ "bpm": 104,
+ "transpose": 2,
+ "calm": false,
+ "musicGain": 0.6,
+ "scenes": [
+  {
+   "id": "b1",
+   "start": 0,
+   "end": 222,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 10,
+     "type": "pop",
+     "gain": 0.5
+    },
+    {
+     "cue": 40,
+     "type": "tick",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "start": 222,
+   "end": 552,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 24,
+     "type": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "cue": 24,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 38,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 52,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 190,
+     "type": "tick",
+     "gain": 0.6
+    },
+    {
+     "cue": 200,
+     "type": "chime",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "start": 552,
+   "end": 890,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 56,
+     "type": "tick",
+     "gain": 0.5
+    },
+    {
+     "cue": 78,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 110,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 150,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 202,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "start": 890,
+   "end": 1230,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 24,
+     "type": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "cue": 24,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 36,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 48,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 200,
+     "type": "tick",
+     "gain": 0.6
+    },
+    {
+     "cue": 206,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "start": 1230,
+   "end": 1520,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 14,
+     "type": "pop",
+     "gain": 0.7
+    },
+    {
+     "cue": 110,
+     "type": "chime",
+     "gain": 0.7
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "k": "swap",
+   "bg": "black",
+   "label": "Use cases",
+   "h": "Three situations,",
+   "swap": [
+    "one safety net."
+   ],
+   "sub": "The same agent, three different trades.",
+   "id": "b1",
+   "start": 0,
+   "end": 222
+  },
+  {
+   "k": "cards",
+   "bg": "black",
+   "label": "From the AegisNet site",
+   "h": "What happens next.",
+   "cards": [
+    {
+     "t": "Treasury autopilot",
+     "d": "Runs automatically"
+    },
+    {
+     "t": "Whale-size trade",
+     "d": "Needs a human"
+    },
+    {
+     "t": "Hacked or buggy agent",
+     "d": "Blocked"
+    }
+   ],
+   "pick": 1,
+   "id": "b2",
+   "start": 222,
+   "end": 552
+  },
+  {
+   "k": "type",
+   "bg": "black2",
+   "label": "Your AI agent's control room",
+   "text": "Autonomy for agents. Control for owners.",
+   "reply": "The owner can stop it at any time.",
+   "id": "b3",
+   "start": 552,
+   "end": 890
+  },
+  {
+   "k": "rows",
+   "bg": "black",
+   "label": "Three outcomes",
+   "h": "Runs. Waits. Blocked.",
+   "rows": [
+    {
+     "a": "Treasury autopilot",
+     "b": "Runs",
+     "c": "automatic"
+    },
+    {
+     "a": "Whale-size trade",
+     "b": "Waits",
+     "c": "needs a human"
+    },
+    {
+     "a": "Hacked or buggy agent",
+     "b": "Blocked",
+     "c": "stopped"
+    }
+   ],
+   "pick": 0,
+   "id": "b4",
+   "start": 890,
+   "end": 1230
+  },
+  {
+   "k": "end",
+   "bg": "black2",
+   "name": "AegisNet",
+   "line": "Three situations, one safety net.",
+   "url": "aegisnet.solrun.fun · @AegisNets",
+   "foot": "AegisNet · Building on Sepolia testnet · Not financial advice",
+   "id": "b5",
+   "start": 1230,
+   "end": 1520
+  }
+ ]
+}

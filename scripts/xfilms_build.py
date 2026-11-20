@@ -120,3 +120,29 @@ build("vybe", 118, 0, False, .7, [
  C(bg="pink", label="Three steps", h="How it works.", cards=[{"t": "Pick markets", "d": "Stock, gold or crypto"}, {"t": "One click", "d": "Every leg opens on Hyperliquid at once"}, {"t": "Earn on every trade", "d": "Creators earn a share of the fees"}], pick=1),
  K(bg="lime", label="Launch a theme in 30 seconds", h="Stock, gold or crypto.", chips=["Stock themes", "Gold themes", "Crypto themes", "You keep custody", "TESTNET", "Built on Hyperliquid"]),
  E(bg="cyan", line="Turn a market opinion into a trade anyone can copy.", url="@vybe_fi", foot="VYBE routes orders to Hyperliquid. VYBE never holds funds or keys. Perps are risky. TESTNET")])
+
+# ---- AegisNet 4-film batch (30 content pieces) ----
+build("aegis_v1", 100, 7, False, .6, [
+ S(bg="black", label="AegisNet", h="Give your first agent", swap=["a name.", "clean routes.", "a human veto."], sub="ENS identity · 1inch SwapVM + Uniswap v4 · World ID proof of human."),
+ T(bg="black2", label="Agent identity · ENS", text="agent1.aegisnet.eth", reply="Every agent, an identity."),
+ C(bg="black", label="The three pieces", h="What an agent gets.", cards=[{"t": "A name", "d": "An ENS identity bound to the agent"}, {"t": "Clean routes", "d": "1inch SwapVM and Uniswap v4"}, {"t": "A human veto", "d": "World ID proof of human"}], pick=2),
+ K(bg="black2", label="Building on Sepolia testnet", h="Guardrails, not guesswork.", chips=["Scoped agent identity", "Enforced permissions", "Programmable routing", "Owner veto"]),
+ E(bg="black", name="AegisNet", line="Let AI agents trade onchain, with a human on the big calls.", url="aegisnet.solrun.fun · @AegisNets", foot="AegisNet · Building on Sepolia testnet · Not financial advice")])
+build("aegis_v2", 92, 5, False, .6, [
+ S(bg="black", label="Agentic DeFi infrastructure", h="A human on", swap=["the big calls.", "the veto.", "every large move."], sub="Anything at or above the owner's threshold pauses until a human clears it."),
+ T(bg="black2", label="Illustrative request", text="Swap $2,500 USDC to ETH via 1inch", reply="Above the threshold. This one waits."),
+ R(bg="black", label="From $1,000 · testnet walkthrough", h="Four steps to cleared.", rows=[{"a": "Agent requests", "b": "Pending", "c": "swap proposed"}, {"a": "Midnight ZK gate", "b": "Checks", "c": "confidential clearance"}, {"a": "World ID", "b": "Waits", "c": "proof of human"}, {"a": "Cleared", "b": "Executes", "c": "onchain"}], pick=2, sub="Illustrative flow based on the AegisNet site walkthrough."),
+ K(bg="black2", label="Autonomy for agents. Control for owners.", h="Who decides?", chips=["Small trades run", "Big trades wait", "Rogue trades stop", "The owner can revoke"]),
+ E(bg="black", name="AegisNet", line="Autonomy for agents. Control for owners.", url="aegisnet.solrun.fun · @AegisNets", foot="AegisNet · Building on Sepolia testnet · Not financial advice")])
+build("aegis_v3", 104, 2, False, .6, [
+ S(bg="black", label="Use cases", h="Three situations,", swap=["one safety net."], sub="The same agent, three different trades."),
+ C(bg="black", label="From the AegisNet site", h="What happens next.", cards=[{"t": "Treasury autopilot", "d": "Runs automatically"}, {"t": "Whale-size trade", "d": "Needs a human"}, {"t": "Hacked or buggy agent", "d": "Blocked"}], pick=1),
+ T(bg="black2", label="Your AI agent's control room", text="Autonomy for agents. Control for owners.", reply="The owner can stop it at any time."),
+ R(bg="black", label="Three outcomes", h="Runs. Waits. Blocked.", rows=[{"a": "Treasury autopilot", "b": "Runs", "c": "automatic"}, {"a": "Whale-size trade", "b": "Waits", "c": "needs a human"}, {"a": "Hacked or buggy agent", "b": "Blocked", "c": "stopped"}], pick=0),
+ E(bg="black2", name="AegisNet", line="Three situations, one safety net.", url="aegisnet.solrun.fun · @AegisNets", foot="AegisNet · Building on Sepolia testnet · Not financial advice")])
+build("aegis_v4", 96, 9, False, .6, [
+ S(bg="black", label="Building in the open", h="Deployed on", swap=["Sepolia.", "testnet.", "Etherscan."], sub="Every contract is live and verifiable on Etherscan. Testnet only."),
+ K(bg="black2", label="The stack", h="Five ingredients.", chips=["ENS subnames", "Midnight ZK", "1inch SwapVM", "Uniswap v4", "World ID"]),
+ T(bg="black", label="Try it", text="Give your first agent guardrails.", reply="Connect a wallet. Run a guarded execution."),
+ C(bg="black2", label="Five steps", h="See it work.", cards=[{"t": "Connect", "d": "A wallet with Sepolia ETH"}, {"t": "Identity", "d": "Give your agent an ENS name"}, {"t": "Small trade", "d": "Runs by itself"}, {"t": "Big trade", "d": "Waits for a human"}, {"t": "Stop", "d": "Start and cancel"}], pick=3),
+ E(bg="black", name="AegisNet", line="Give your first agent guardrails.", url="aegisnet.solrun.fun · @AegisNets", foot="AegisNet · Building on Sepolia testnet · Not financial advice")])

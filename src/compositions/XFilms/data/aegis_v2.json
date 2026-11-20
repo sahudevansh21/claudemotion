@@ -1,0 +1,251 @@
+{
+ "fps": 60,
+ "durationInFrames": 1594,
+ "bpm": 92,
+ "transpose": 5,
+ "calm": false,
+ "musicGain": 0.6,
+ "scenes": [
+  {
+   "id": "b1",
+   "start": 0,
+   "end": 366,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 10,
+     "type": "pop",
+     "gain": 0.5
+    },
+    {
+     "cue": 40,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 112,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 184,
+     "type": "tick",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "start": 366,
+   "end": 684,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 56,
+     "type": "tick",
+     "gain": 0.5
+    },
+    {
+     "cue": 78,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 110,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 150,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 182,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "start": 684,
+   "end": 1024,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 24,
+     "type": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "cue": 24,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 36,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 48,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 60,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 200,
+     "type": "tick",
+     "gain": 0.6
+    },
+    {
+     "cue": 206,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "start": 1024,
+   "end": 1304,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 16,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 26,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 36,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 46,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 120,
+     "type": "whoosh",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "start": 1304,
+   "end": 1594,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 14,
+     "type": "pop",
+     "gain": 0.7
+    },
+    {
+     "cue": 110,
+     "type": "chime",
+     "gain": 0.7
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "k": "swap",
+   "bg": "black",
+   "label": "Agentic DeFi infrastructure",
+   "h": "A human on",
+   "swap": [
+    "the big calls.",
+    "the veto.",
+    "every large move."
+   ],
+   "sub": "Anything at or above the owner's threshold pauses until a human clears it.",
+   "id": "b1",
+   "start": 0,
+   "end": 366
+  },
+  {
+   "k": "type",
+   "bg": "black2",
+   "label": "Illustrative request",
+   "text": "Swap $2,500 USDC to ETH via 1inch",
+   "reply": "Above the threshold. This one waits.",
+   "id": "b2",
+   "start": 366,
+   "end": 684
+  },
+  {
+   "k": "rows",
+   "bg": "black",
+   "label": "From $1,000 · testnet walkthrough",
+   "h": "Four steps to cleared.",
+   "rows": [
+    {
+     "a": "Agent requests",
+     "b": "Pending",
+     "c": "swap proposed"
+    },
+    {
+     "a": "Midnight ZK gate",
+     "b": "Checks",
+     "c": "confidential clearance"
+    },
+    {
+     "a": "World ID",
+     "b": "Waits",
+     "c": "proof of human"
+    },
+    {
+     "a": "Cleared",
+     "b": "Executes",
+     "c": "onchain"
+    }
+   ],
+   "pick": 2,
+   "sub": "Illustrative flow based on the AegisNet site walkthrough.",
+   "id": "b3",
+   "start": 684,
+   "end": 1024
+  },
+  {
+   "k": "cluster",
+   "bg": "black2",
+   "label": "Autonomy for agents. Control for owners.",
+   "h": "Who decides?",
+   "chips": [
+    "Small trades run",
+    "Big trades wait",
+    "Rogue trades stop",
+    "The owner can revoke"
+   ],
+   "id": "b4",
+   "start": 1024,
+   "end": 1304
+  },
+  {
+   "k": "end",
+   "bg": "black",
+   "name": "AegisNet",
+   "line": "Autonomy for agents. Control for owners.",
+   "url": "aegisnet.solrun.fun · @AegisNets",
+   "foot": "AegisNet · Building on Sepolia testnet · Not financial advice",
+   "id": "b5",
+   "start": 1304,
+   "end": 1594
+  }
+ ]
+}

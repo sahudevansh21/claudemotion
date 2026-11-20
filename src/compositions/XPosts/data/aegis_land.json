@@ -1,0 +1,246 @@
+[
+ {
+  "a": "Brand",
+  "k": "big",
+  "h": "Autonomy for agents. Control for owners.",
+  "hi": "Control for owners.",
+  "s": "Guardrails for AI agents that trade onchain.",
+  "v": "mark",
+  "cap": "Autonomy for agents. Control for owners. AegisNet gives an AI agent a name (ENS), clean routes (1inch, Uniswap v4) and a human veto (World ID). Building on Sepolia testnet."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "Your AI agent's control room.",
+  "hi": "control room.",
+  "v": "shot:dashboard",
+  "cap": "Your AI agent's control room: the AegisNet dashboard, where the owner sees what the agent does and can stop it at any time. Building on Sepolia testnet."
+ },
+ {
+  "a": "Product",
+  "k": "big",
+  "h": "Every agent, an identity.",
+  "hi": "identity.",
+  "s": "AegisNet binds every agent to an ENS identity.",
+  "v": "ens",
+  "cap": "Every agent, an identity. AegisNet binds each agent to an ENS name, like agent1.aegisnet.eth, so it is easy to recognise and track."
+ },
+ {
+  "a": "Product",
+  "k": "big",
+  "h": "Small ones run. Big ones wait. Rogue ones stop.",
+  "hi": "Rogue ones stop.",
+  "v": "gate",
+  "cap": "Small trades run on their own. Big trades wait for a human. Rogue trades stop. That is the AegisNet safety net, on testnet."
+ },
+ {
+  "a": "Product",
+  "k": "big",
+  "h": "A human on the big calls.",
+  "hi": "big calls.",
+  "s": "Anything at or above the owner's threshold pauses until a human clears it.",
+  "v": "flow",
+  "cap": "A human on the big calls. A move at or above the owner's threshold pauses for Midnight ZK clearance and World ID proof of human before it clears. Testnet."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "Three situations, one safety net.",
+  "hi": "one safety net.",
+  "v": "shot:situations",
+  "cap": "Three situations, one safety net: a treasury autopilot that runs automatically, a whale-size trade that needs a human, and a hacked or buggy agent that is blocked. From the AegisNet site."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "Four phases, one request.",
+  "hi": "one request.",
+  "v": "shot:phases",
+  "cap": "Four phases, one request. The AegisNet site traces a request from the agent to the chain, so you can see where each check sits. Testnet."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "Deployed on Sepolia.",
+  "hi": "Sepolia.",
+  "v": "shot:contracts",
+  "cap": "Deployed on Sepolia. The AegisNet site lists its contracts and their roles, each verifiable on Etherscan. Testnet only."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "See it work in 5 steps.",
+  "hi": "5 steps.",
+  "v": "shot:walkthrough",
+  "cap": "See it work in 5 steps: connect a wallet, give your agent an identity, run a small trade, run a big trade that waits for a human, and stop a trade you don't like. Testnet."
+ },
+ {
+  "a": "Product",
+  "k": "shot",
+  "h": "Built for owners.",
+  "hi": "owners.",
+  "v": "shot:benefits",
+  "cap": "Scoped agent identity, enforced permissions, Midnight ZK clearance on big moves, programmable routing, agent-gated liquidity and an owner veto. The AegisNet owner toolkit, from the site."
+ },
+ {
+  "a": "Product",
+  "k": "list",
+  "h": "Six things owners get.",
+  "hi": "owners get.",
+  "items": [
+   "Scoped agent identity",
+   "Enforced permissions",
+   "Midnight ZK clearance on big moves",
+   "Programmable routing",
+   "Agent-gated liquidity",
+   "Owner veto"
+  ],
+  "cap": "Six things AegisNet gives owners: scoped agent identity, enforced permissions, Midnight ZK clearance on big moves, programmable routing, agent-gated liquidity, and an owner veto."
+ },
+ {
+  "a": "Product",
+  "k": "big",
+  "h": "Clean routes for every trade.",
+  "hi": "Clean routes",
+  "s": "Trades route through 1inch SwapVM and Uniswap v4.",
+  "v": "route",
+  "cap": "Clean routes for every trade. AegisNet routes an agent's trades through 1inch SwapVM and Uniswap v4 instead of ad hoc paths."
+ },
+ {
+  "a": "Education",
+  "k": "big",
+  "h": "What is an agent with a wallet?",
+  "hi": "agent with a wallet?",
+  "s": "Software that can sign transactions for you. Useful, and risky without limits.",
+  "v": "mark",
+  "cap": "What is an AI agent with a wallet? Software that can sign transactions for you. Useful, and risky without limits. That is the gap AegisNet is built for."
+ },
+ {
+  "a": "Education",
+  "k": "vs",
+  "h": "Raw key vs scoped identity.",
+  "hi": "scoped identity.",
+  "items": [
+   "Raw private key|Can do anything, to anyone, at any size.",
+   "Scoped identity|A named agent with hard limits and a human veto."
+  ],
+  "cap": "Raw private key: an agent can do anything. Scoped identity: a named agent with hard limits and a human veto. Agents with a raw private key can do anything, as the AegisNet site puts it."
+ },
+ {
+  "a": "Education",
+  "k": "big",
+  "h": "What is proof of human?",
+  "hi": "proof of human?",
+  "s": "A way to show a real person stands behind an approval. World ID is the one AegisNet uses.",
+  "v": "flow",
+  "cap": "Proof of human is a way to show that a real person stands behind an approval. AegisNet uses World ID for the big calls."
+ },
+ {
+  "a": "Education",
+  "k": "big",
+  "h": "Why a readable name?",
+  "hi": "readable name?",
+  "s": "A name beats a raw address when you have to recognise an agent at a glance.",
+  "v": "ens",
+  "cap": "Why give an agent a readable name? A name beats a raw address when you need to recognise an agent at a glance. AegisNet uses ENS."
+ },
+ {
+  "a": "Education",
+  "k": "big",
+  "h": "Why start on testnet?",
+  "hi": "testnet?",
+  "s": "Try the guardrails with testnet funds before anything real is at stake.",
+  "v": "stack",
+  "cap": "Why start on testnet? You can try the guardrails with testnet funds before anything real is at stake. AegisNet is building on Sepolia."
+ },
+ {
+  "a": "Community",
+  "k": "poll",
+  "h": "How much should an agent move alone?",
+  "hi": "alone?",
+  "items": [
+   "A  Nothing",
+   "B  Up to $100",
+   "C  Up to $1,000",
+   "D  More, with limits"
+  ],
+  "cap": "How much should an AI agent be allowed to move without asking you? A) Nothing B) Up to $100 C) Up to $1,000 D) More, with limits. Tell us why."
+ },
+ {
+  "a": "Community",
+  "k": "poll",
+  "h": "What should always need a human?",
+  "hi": "always",
+  "items": [
+   "A  Large transfers",
+   "B  New contracts",
+   "C  Changing limits",
+   "D  New tokens"
+  ],
+  "cap": "What should always need a human? A) Large transfers B) New contracts C) Changing its own limits D) Buying new tokens."
+ },
+ {
+  "a": "Community",
+  "k": "poll",
+  "h": "What would you name your agent?",
+  "hi": "name",
+  "items": [
+   "A  A person's name",
+   "B  A job title",
+   "C  A joke",
+   "D  A number"
+  ],
+  "s": "Every agent gets an ENS name. Reply A to D.",
+  "cap": "Every agent on AegisNet gets an ENS name. What would you call yours? A) A person's name B) A job title C) A joke D) A number."
+ },
+ {
+  "a": "Opinion",
+  "k": "quote",
+  "h": "Autonomy needs a brake pedal.",
+  "hi": "brake pedal.",
+  "s": "Our view",
+  "cap": "Our view: autonomy needs a brake pedal. An AI agent with your wallet and no brakes is a liability."
+ },
+ {
+  "a": "Opinion",
+  "k": "quote",
+  "h": "Routine should run itself. The big calls should come to you.",
+  "hi": "come to you.",
+  "s": "Our view",
+  "cap": "Our view: routine should run by itself, and the big calls should come to you. That is the whole design."
+ },
+ {
+  "a": "Use case",
+  "k": "big",
+  "h": "A treasury, on autopilot.",
+  "hi": "autopilot.",
+  "s": "Hypothetical. Small rebalancing trades run on their own, inside limits.",
+  "v": "gate",
+  "cap": "Use case (hypothetical): a treasury agent rebalances with small trades that run on their own, inside limits. Anything larger waits for a human. Testnet illustration."
+ },
+ {
+  "a": "Use case",
+  "k": "big",
+  "h": "A whale-size trade.",
+  "hi": "whale-size",
+  "s": "Hypothetical. The agent spots an opportunity above its limit and asks first.",
+  "v": "flow",
+  "cap": "Use case (hypothetical): an agent spots an opportunity above its limit. It does not act alone; it waits for Midnight ZK clearance and a human. Testnet illustration."
+ },
+ {
+  "a": "Use case",
+  "k": "big",
+  "h": "A buggy agent, stopped.",
+  "hi": "stopped.",
+  "s": "Hypothetical. Calls outside the whitelist are blocked, and the owner can revoke it.",
+  "v": "stack",
+  "cap": "Use case (hypothetical): an agent goes wrong. Calls outside its whitelist are blocked, and the owner can revoke it. Testnet illustration."
+ },
+ {
+  "a": "Brand",
+  "k": "end",
+  "h": "AegisNet",
+  "s": "Let AI agents trade onchain, with a human on the big calls.",
+  "cap": "AegisNet: let AI agents trade onchain, with a human on the big calls. An ENS name, clean routes through 1inch and Uniswap v4, and a World ID human veto. Building on Sepolia testnet. aegisnet.solrun.fun"
+ }
+]

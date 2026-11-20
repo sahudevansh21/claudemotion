@@ -11,6 +11,10 @@ import terranode from "./data/terranode.json";
 import desci from "./data/desci.json";
 import polymate from "./data/polymate.json";
 import vybe from "./data/vybe.json";
+import aegis_v4 from "./data/aegis_v4.json";
+import aegis_v3 from "./data/aegis_v3.json";
+import aegis_v2 from "./data/aegis_v2.json";
+import aegis_v1 from "./data/aegis_v1.json";
 
 const mk = (id: string, th: Parameters<typeof makeFilm>[0], d: unknown) => makeFilm(th, d as Film, `xfilms/${id}.wav`);
 export const FILMS: { id: string; name: string; frames: number; C: React.FC }[] = [
@@ -24,5 +28,9 @@ export const FILMS: { id: string; name: string; frames: number; C: React.FC }[] 
   { id: "terranode", name: "TerraNode", frames: terranode.durationInFrames, C: mk("terranode", T.terranode, terranode) },
   { id: "desci", name: "DeSci", frames: desci.durationInFrames, C: mk("desci", T.desci, desci) },
   { id: "polymate", name: "PolyMate", frames: polymate.durationInFrames, C: mk("polymate", T.polymate, polymate) },
+  { id: "aegisv1", name: "AegisNet v1", frames: aegis_v1.durationInFrames, C: mk("aegis_v1", T.aegis, aegis_v1) },
+  { id: "aegisv2", name: "AegisNet v2", frames: aegis_v2.durationInFrames, C: mk("aegis_v2", T.aegis, aegis_v2) },
+  { id: "aegisv3", name: "AegisNet v3", frames: aegis_v3.durationInFrames, C: mk("aegis_v3", T.aegis, aegis_v3) },
+  { id: "aegisv4", name: "AegisNet v4", frames: aegis_v4.durationInFrames, C: mk("aegis_v4", T.aegis, aegis_v4) },
   { id: "vybe", name: "VYBE", frames: vybe.durationInFrames, C: mk("vybe", T.vybe, vybe) },
 ];

@@ -1,0 +1,237 @@
+{
+ "fps": 60,
+ "durationInFrames": 1546,
+ "bpm": 100,
+ "transpose": 7,
+ "calm": false,
+ "musicGain": 0.6,
+ "scenes": [
+  {
+   "id": "b1",
+   "start": 0,
+   "end": 366,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 10,
+     "type": "pop",
+     "gain": 0.5
+    },
+    {
+     "cue": 40,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 112,
+     "type": "tick",
+     "gain": 0.4
+    },
+    {
+     "cue": 184,
+     "type": "tick",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "start": 366,
+   "end": 646,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 56,
+     "type": "tick",
+     "gain": 0.5
+    },
+    {
+     "cue": 78,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 110,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 150,
+     "type": "tick",
+     "gain": 0.3
+    },
+    {
+     "cue": 144,
+     "type": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "start": 646,
+   "end": 976,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 24,
+     "type": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "cue": 24,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 38,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 52,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 190,
+     "type": "tick",
+     "gain": 0.6
+    },
+    {
+     "cue": 200,
+     "type": "chime",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "start": 976,
+   "end": 1256,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 16,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 26,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 36,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 46,
+     "type": "pop",
+     "gain": 0.3
+    },
+    {
+     "cue": 120,
+     "type": "whoosh",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "start": 1256,
+   "end": 1546,
+   "cues": {},
+   "sfx": [
+    {
+     "cue": 14,
+     "type": "pop",
+     "gain": 0.7
+    },
+    {
+     "cue": 110,
+     "type": "chime",
+     "gain": 0.7
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "k": "swap",
+   "bg": "black",
+   "label": "AegisNet",
+   "h": "Give your first agent",
+   "swap": [
+    "a name.",
+    "clean routes.",
+    "a human veto."
+   ],
+   "sub": "ENS identity · 1inch SwapVM + Uniswap v4 · World ID proof of human.",
+   "id": "b1",
+   "start": 0,
+   "end": 366
+  },
+  {
+   "k": "type",
+   "bg": "black2",
+   "label": "Agent identity · ENS",
+   "text": "agent1.aegisnet.eth",
+   "reply": "Every agent, an identity.",
+   "id": "b2",
+   "start": 366,
+   "end": 646
+  },
+  {
+   "k": "cards",
+   "bg": "black",
+   "label": "The three pieces",
+   "h": "What an agent gets.",
+   "cards": [
+    {
+     "t": "A name",
+     "d": "An ENS identity bound to the agent"
+    },
+    {
+     "t": "Clean routes",
+     "d": "1inch SwapVM and Uniswap v4"
+    },
+    {
+     "t": "A human veto",
+     "d": "World ID proof of human"
+    }
+   ],
+   "pick": 2,
+   "id": "b3",
+   "start": 646,
+   "end": 976
+  },
+  {
+   "k": "cluster",
+   "bg": "black2",
+   "label": "Building on Sepolia testnet",
+   "h": "Guardrails, not guesswork.",
+   "chips": [
+    "Scoped agent identity",
+    "Enforced permissions",
+    "Programmable routing",
+    "Owner veto"
+   ],
+   "id": "b4",
+   "start": 976,
+   "end": 1256
+  },
+  {
+   "k": "end",
+   "bg": "black",
+   "name": "AegisNet",
+   "line": "Let AI agents trade onchain, with a human on the big calls.",
+   "url": "aegisnet.solrun.fun · @AegisNets",
+   "foot": "AegisNet · Building on Sepolia testnet · Not financial advice",
+   "id": "b5",
+   "start": 1256,
+   "end": 1546
+  }
+ ]
+}
