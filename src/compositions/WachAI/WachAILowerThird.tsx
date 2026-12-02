@@ -9,7 +9,8 @@ import { W, W_EASE, W_FONTS } from "./brand";
  */
 export const WachAILowerThird: React.FC<{ name: string }> = ({ name }) => {
   const f = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps, durationInFrames, width, height } = useVideoConfig();
+  const V = height > width; // portrait: sit above the phone UI / caption zone
   const t = f / fps;
   const end = durationInFrames / fps;
   const CL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -19,7 +20,7 @@ export const WachAILowerThird: React.FC<{ name: string }> = ({ name }) => {
   const out = interpolate(t, [end - 0.6, end - 0.1], [0, 1], { ...CL, easing: W_EASE.inOut });
   return (
     <AbsoluteFill style={{ background: "transparent" }}>
-      <div style={{ position: "absolute", left: 110, bottom: 120, display: "flex", alignItems: "stretch", gap: 24, opacity: 1 - out, transform: `translateY(${out * 16}px)` }}>
+      <div style={{ position: "absolute", left: V ? 70 : 110, bottom: V ? 420 : 120, display: "flex", alignItems: "stretch", gap: 24, opacity: 1 - out, transform: `translateY(${out * 16}px)` }}>
         <div style={{ width: 5, borderRadius: 3, background: W.sage, transform: `scaleY(${bar})`, transformOrigin: "bottom" }} />
         <div style={{ padding: "18px 30px 20px", borderRadius: 18, background: "rgba(8,8,8,0.72)", border: `1px solid ${W.line}`, clipPath: `inset(0 ${(1 - bar) * 100}% 0 0 round 18px)` }}>
           <div style={{ fontFamily: W_FONTS.head, fontWeight: 600, fontSize: 50, color: W.text, letterSpacing: -0.5, opacity: l1, transform: `translateY(${(1 - l1) * 14}px)` }}>{name}</div>

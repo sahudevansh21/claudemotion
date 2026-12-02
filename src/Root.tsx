@@ -217,6 +217,27 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ name: "Your Name" }}
       />
 
+      {/* WACHAI vertical (portrait) cut of the same film: 1080x1920 @ 120 fps, 30 s. */}
+      <Composition
+        id="WachAIVertical"
+        component={WachAIFilm}
+        width={1080}
+        height={1920}
+        fps={120}
+        durationInFrames={3600}
+      />
+
+      {/* WACHAI lower-third, portrait: 1080x1920 @ 120 fps, 6 s, transparent. */}
+      <Composition
+        id="WachAILowerThirdVertical"
+        component={WachAILowerThird}
+        width={1080}
+        height={1920}
+        fps={120}
+        durationInFrames={720}
+        defaultProps={{ name: "Your Name" }}
+      />
+
       {/* @new-composition-registrations (scripts/new-composition.mjs inserts above this line) */}
 
       <Folder name="Templates">
