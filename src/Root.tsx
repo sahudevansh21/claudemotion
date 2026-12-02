@@ -18,6 +18,8 @@ import { PolymateMinimal } from "./compositions/Polymate/PolymateMinimal";
 import { PolymateForum } from "./compositions/Polymate/PolymateForum";
 import { PolymateGoldenHour } from "./compositions/Polymate/PolymateGoldenHour";
 import { PolymateQuick20 } from "./compositions/Polymate/PolymateQuick20";
+import { WachAIFilm } from "./compositions/WachAI/WachAIFilm";
+import { WachAILowerThird } from "./compositions/WachAI/WachAILowerThird";
 import { BCMPromo } from "./compositions/BCM/BCMPromo";
 import { NightshiftNyx, NightshiftNyx20 } from "./compositions/Nightshift/NightshiftNyx";
 // @new-composition-imports (scripts/new-composition.mjs inserts above this line)
@@ -192,6 +194,27 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         fps={30}
         durationInFrames={600}
+      />
+
+      {/* WACHAI motion film: 1920x1080 @ 120 fps, 30 s = 3,600 frames, silent. */}
+      <Composition
+        id="WachAI"
+        component={WachAIFilm}
+        width={1920}
+        height={1080}
+        fps={120}
+        durationInFrames={3600}
+      />
+
+      {/* WACHAI lower-third (transparent, render as ProRes 4444): 6 s @ 120 fps. */}
+      <Composition
+        id="WachAILowerThird"
+        component={WachAILowerThird}
+        width={1920}
+        height={1080}
+        fps={120}
+        durationInFrames={720}
+        defaultProps={{ name: "Your Name" }}
       />
 
       {/* @new-composition-registrations (scripts/new-composition.mjs inserts above this line) */}
