@@ -235,16 +235,16 @@ the Studio preview.
 
 ## Standing style rule (set by the user, in force until they renew it)
 
-All videos must follow the motion grammar of the five reference launch films analysed in
-`docs/references/ANALYSIS.md` (Krea 3, Notion agents, Conqueror, "Pages.", Supabase Middleware), and nothing else.
+All videos must follow the motion grammar of the reference launch film analysed in
+`docs/references/ANALYSIS.md` ("Widget Studio", supplied 14 Dec 2026), and nothing else.
 Do not introduce other animation styles (no colour-block wipes, stamps, shakes or other house styles of my own).
 Use only these devices:
-1. Headline words blur in/out and are swapped in place, never hard-cut.
-2. A cursor or typing caret drives the story.
-3. One idea per beat, on one flat colour (Notion/Conqueror) or one tilted dark 3D plane (Pages/Supabase).
-4. Simplified UI cards rise in from below with soft shadows; leaderboard rows highlight "our" row in a black pill.
-5. Logos/icons float and cluster; code and terminals type on.
-6. End on a centred logo plus one line or URL.
+1. Typed text with a blinking caret opens the film; wordmarks type on.
+2. A cursor clicks and changes UI state (button to confirmed, toggle morphs the preview).
+3. Dark UI cards on a light canvas, on a tilted 3D plane: they fan, count up, spread into a row and exit with motion blur.
+4. "X in. / Y out." pairs and word-by-word headlines with one accent word.
+5. A wall of cards under a depth blur for the big claim; a "Works on ___." carousel.
+6. End on logo + wordmark + one line + URL pill.
 Content stays real data only; do not reuse the reference brands' logos, names or figures.
 If the user supplies new reference videos, that replaces this list: re-analyse and update `docs/references/ANALYSIS.md` first.
 

@@ -1,4 +1,35 @@
-# Reference launch films — analysis (5 supplied files)
+# Reference launch film — analysis (current)
+
+Supplied 14 Dec 2026: `download.mp4`, the "Widget Studio" launch film. 1280x720, 60 fps, 42.1 s, no audio track. Read from a 1 fps contact sheet plus full-size frame grabs. It replaces the five films below as the standing reference.
+
+| Time (s) | Beat |
+| --- | --- |
+| 0-2 | Pale blue/lilac gradient. "Introducing" is typed letter by letter with a blinking caret, centred. |
+| 2-4.5 | Gradient clears to off-white. The logo mark pops in alone, then the wordmark types on beside it. The lock-up exits with a horizontal motion blur. |
+| 5-9 | Small heading at the top: "Built from your channel." Dark UI cards sit on a tilted 3D plane, stacked and fanned. A cursor clicks, numbers count up, a small white label chip names each card. The cards then spread into a row and leave with motion blur. |
+| 10-12.5 | "Link in." under a red link pill. The pill turns into a dark widget card: "Widget out." ("Widget" in blue). The cursor clicks Subscribe and it becomes Subscribed. |
+| 13-15.5 | A faint dotted grid. "made for your channel." builds word by word, with the accent words in blue. Then the line slides across. |
+| 16-19 | An input field. "youtube.com/@..." is typed, the cursor clicks "Use link", and it becomes "Added ✓". The panel grows into a preview holding the widget. |
+| 19-24.5 | The cursor clicks Subscribe and it becomes Subscribed. A 16:9 / 9:16 toggle is clicked and the preview morphs to vertical. |
+| 25-29 | A wall of dozens of tilted cards, a slow zoom, then a depth blur. "Your name. / On every widget." sits over it, with the accent line in blue. |
+| 29.5-36.5 | A carousel of cards slides sideways. "Works on Twitch." / "Kick." / "TikTok." / "Instagram." / "X.", each platform word in its own colour. Coloured dots, then "Works on every platform." |
+| 37-42 | Logo mark, then the wordmark types on, "Available now" and a small URL pill. |
+
+## Motion grammar (to copy)
+1. Typed text with a blinking caret opens and closes the film. Wordmarks type on.
+2. Off-white canvas, dark UI cards with soft shadows, a cursor that clicks and changes state (Subscribe to Subscribed, Use link to Added ✓).
+3. A small heading above a tilted 3D plane of cards that fan, count up, spread into a row, and leave with directional motion blur.
+4. Two-beat "X in. / Y out." statements, and headlines built word by word with one accent word or line.
+5. Toggles morph the preview (16:9 to 9:16).
+6. A wall of cards under a depth blur for the big claim, then a "Works on ___." carousel with the varying word accented.
+7. End on logo + wordmark + one line + URL pill.
+Transitions are blur and slide, never hard cuts or colour wipes.
+
+---
+
+# Previous references (superseded 14 Dec 2026)
+
+## Reference launch films — analysis (5 supplied files)
 
 Source: user uploads (whatships.com is blocked by the environment network policy). Timings read from 1-in-N contact sheets, hard-cut detection (scene>0.25) and ebur128. No speech transcript: the Whisper model download is blocked, so any voiceover is unverified.
 

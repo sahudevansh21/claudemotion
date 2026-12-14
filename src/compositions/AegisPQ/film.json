@@ -1,0 +1,16 @@
+{
+  "fps": 120,
+  "seconds": 20,
+  "note": "Scene starts/lengths in seconds. Motion grammar: docs/references/ANALYSIS.md (Widget Studio film). sfx times are absolute seconds, read by scripts/aegispq/generate_audio.py.",
+  "scenes": [
+    { "id": "intro", "start": 0.0, "len": 1.6 },
+    { "id": "logo", "start": 1.6, "len": 1.8 },
+    { "id": "built", "start": 3.4, "len": 3.2 },
+    { "id": "inout", "start": 6.6, "len": 2.2 },
+    { "id": "headline", "start": 8.8, "len": 1.8 },
+    { "id": "panic", "start": 10.6, "len": 3.4 },
+    { "id": "wall", "start": 14.0, "len": 2.0 },
+    { "id": "works", "start": 16.0, "len": 2.0 },
+    { "id": "end", "start": 18.0, "len": 2.0 }
+  ]
+}
