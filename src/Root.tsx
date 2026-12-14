@@ -54,6 +54,7 @@ import { AegisX20 } from "./compositions/XPosts/aegis_x20";
 import { CollateraX20 } from "./compositions/XPosts/collatera_x20";
 import { AllocraX20 } from "./compositions/XPosts/allocra_x20";
 import { AegisPQX20 } from "./compositions/XPosts/aegispq_x20";
+import { AegisPQBanner } from "./compositions/XPosts/aegispq_banner";
 import { AegisPQFilm, AEGISPQ_FILM_FPS, AEGISPQ_FILM_FRAMES } from "./compositions/AegisPQ/AegisPQFilm";
 import { Lampzi } from "./compositions/Lampzi/Lampzi";
 import { LampziWalk } from "./compositions/Lampzi/walk/Walk";
@@ -295,6 +296,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PolymateX20" component={PolymateX20} width={1080} height={1350} fps={1} durationInFrames={20} />
       {/* 120 fps at the user's request (overrides the 60 fps default for this film). */}
       <Composition id="AegisPQFilm" component={AegisPQFilm} width={1920} height={1080} fps={AEGISPQ_FILM_FPS} durationInFrames={AEGISPQ_FILM_FRAMES} />
+      <Composition id="AegisPQBanner" component={AegisPQBanner} width={1500} height={500} fps={1} durationInFrames={1} />
       <Composition id="AegisPQX20" component={AegisPQX20} width={1920} height={1080} fps={1} durationInFrames={20} />
       <Composition id="AegisLand" component={AegisLand} width={1920} height={1080} fps={1} durationInFrames={26} />
       {FILMS.map((fm) => <Composition key={fm.id} id={`Film-${fm.id}`} component={fm.C} width={1920} height={1080} fps={60} durationInFrames={fm.frames} />)}
